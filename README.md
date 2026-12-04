@@ -14,7 +14,7 @@
 ## About Me
 
 - 💻 Javascript and HTML Developer
-- 🔥 Member of **TEAM XSPAM**
+- 🔥 Owner of **TEAM XSPAM**
 - 🌐 Building web stuff and shipping it live
 
 <p>
